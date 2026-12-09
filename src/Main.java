@@ -4,6 +4,6 @@ public class Main {
     }
 
     public static String greet(String name) {
-        return "Hi, " + name;
+        return "Hello, " + name + "!";
     }
 }
